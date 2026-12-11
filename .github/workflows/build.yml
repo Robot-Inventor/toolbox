@@ -13,10 +13,6 @@ jobs:
         permissions:
             contents: read
 
-        strategy:
-            matrix:
-                node-version: [latest]
-
         steps:
             - uses: actions/checkout@v7
 

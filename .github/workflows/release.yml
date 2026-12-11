@@ -15,10 +15,6 @@ jobs:
             id-token: write
             pull-requests: write
 
-        strategy:
-            matrix:
-                node-version: [latest]
-
         steps:
             - uses: actions/checkout@v7
 

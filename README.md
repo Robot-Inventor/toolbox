@@ -17,19 +17,19 @@ https://toolbox.roboin.io/
 ```bash
 git clone https://github.com/Robot-Inventor/toolbox.git
 cd toolbox
-npm install
+bun install
 ```
 
 ### 開発モード
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 ### ビルド
 
 ```bash
-npm run build
+bun run build
 ```
 
 ### プルリクエスト
@@ -37,9 +37,9 @@ npm run build
 プルリクエストの送信前には、次のコマンドを実行してください。
 
 ```bash
-npm run lint
-npm run format
+bun run lint
+bun run format
 
 # 変更履歴を記録
-npx changeset
+bunx changeset
 ```
