@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
-    "@pierre/diffs": "^1.4.2",
+    "@pierre/diffs": "^1.7.3",
     "@react-router/node": "^8.0.0",
     "@react-router/serve": "^8.0.0",
     "@vscode/vscode-languagedetection": "1.0.23",
