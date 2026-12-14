@@ -249,7 +249,7 @@ const enqueueModelRun = (): ModelRunSlot => {
     });
 
     return {
-        finish: () => {
+        finish: (): void => {
             resolve(null);
         },
         previous: previousRun
