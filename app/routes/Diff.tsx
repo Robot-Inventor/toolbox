@@ -10,7 +10,6 @@ import {
     sectionStyles,
     selectStyles
 } from "./Diff.css";
-// oxlint-disable-next-line roboin/logical-newline
 import { FileDiff } from "@pierre/diffs/react";
 import type { MetaDescriptor } from "react-router";
 import { TextAreaField } from "../components/TextAreaField";

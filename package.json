@@ -10,7 +10,7 @@
     "typecheck": "react-router typegen && tsc",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "react-router typegen && tsc && oxlint ./app && knip",
+    "lint": "react-router typegen && knip && oxlint --type-check app",
     "ci:version": "changeset version",
     "ci:publish": "changeset publish"
   },

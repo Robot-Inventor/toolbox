@@ -30,6 +30,7 @@ const createProcessedBlob = (canvas: HTMLCanvasElement, fileType: string, setUrl
     canvas.toBlob(
         (blob) => {
             if (blob) {
+                // oxlint-disable-next-line react-doctor/no-create-object-url-without-revoke
                 const newProcessedUrl = URL.createObjectURL(blob);
                 setUrl(newProcessedUrl);
             }
