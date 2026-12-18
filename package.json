@@ -7,7 +7,6 @@
     "build": "react-router build",
     "dev": "react-router dev",
     "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "react-router typegen && knip && oxlint --type-check app",
@@ -46,7 +45,6 @@
     "oxc-transform-react": "^0.163.0",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
-    "typescript": "^7.1.2",
     "vite": "^8.4.4"
   }
 }
