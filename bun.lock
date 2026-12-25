@@ -10,7 +10,7 @@
         "@react-router/node": "^8.5.5",
         "@react-router/serve": "^8.5.5",
         "@vscode/vscode-languagedetection": "1.0.23",
-        "isbot": "^5.2.7",
+        "isbot": "^5.2.8",
         "lucide-react": "^1.96.0",
         "modern-screenshot": "^4.7.0",
         "qrcode.react": "^4.2.0",
@@ -1047,7 +1047,7 @@
 
     "isarray": ["isarray@2.0.5", "", {}, "sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw=="],
 
-    "isbot": ["isbot@5.2.7", "", {}, "sha512-NrqLx09TSh8AjMhSH145yKBmOGHYLmy6KHkS4nQxQvT59CTYyiLYvCGksidlBgnUYZBdCY2bbwKJD6eZ0J/XVw=="],
+    "isbot": ["isbot@5.2.8", "", {}, "sha512-OxkunC2Zmya5ekzp7kfIw+R33Nr7FZYkOrflPJpstgqUoW4ASZzN8fZnaWlEoW08w0rVq31NApzVugmEsZjVpA=="],
 
     "isexe": ["isexe@2.0.0", "", {}, "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="],
 
